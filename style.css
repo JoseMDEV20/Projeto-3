@@ -1,0 +1,199 @@
+/*
+Esta é a fonte usada nas frases de efeito e no título da página
+.dancing-script-<uniquifier> {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+Esta é a fonte usada nos títulos
+.federant-regular {
+    font-family: "Federant", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+*/
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F5F1E7;
+}
+
+.container-navbar {
+    background-color: #A5A58D;
+    border: 1px solid #000;
+    border-radius: 2cap;
+}
+
+.container-sobre,
+.container-eventos,
+.container-destaques,
+.container-classicos,
+.container-contato {
+    border-radius: 2cap;
+}
+
+body, h1, h2, h4, h5, h6, p, a, li, div {
+    color: #3E2F1C !important;
+}
+
+.container-navbar h1 {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.nav-item .nav-link {
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.nav-item:hover .nav-link,
+.nav-item:focus-within .nav-link {
+    transform: translateY(-2px) scale(1.05);
+    z-index: 1;
+}
+
+.container-carousel {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.container-carousel img {
+    border-radius: 10px;
+}
+
+.carousel-caption h5, p {
+    color: #fff !important;
+}
+
+.container-sobre,
+.container-eventos,
+.container-destaques,
+.container-classicos,
+.container-contato {
+    background-color: #6B2E2E !important;
+}
+
+h3 {
+    font-family: "Federant", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #C1A875 !important;
+}
+
+.nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: #D8CBB3 !important;
+    color: #3E2F1C !important;
+    box-shadow: none;
+}
+
+.card-text {
+    color: #333 !important;
+}
+
+.col-card {
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.col-card:hover,
+.col-card:focus-within .col-card {
+    transform: translateY(-2px) scale(1.05);
+    z-index: 1;
+}
+
+.btn-vinho {
+    background-color: #6B2E2E !important;
+    color: #F5F1E7 !important;
+}
+
+
+
+.form-genero button {
+    color: #000 !important;
+    background-color: #fff !important;
+}
+
+.btn-outline {
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.btn-outline:hover,
+.btn-outline:focus-within .btn-outlin {
+    transform: translateY(-2px) scale(1.05);
+    z-index: 1;
+}
+
+.form-contato label, button {
+    color: #F5F1E7 !important;
+}
+
+.btn-enviar {
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.btn-enviar:hover,
+.btn-enviar:focus {
+    transform: translateY(-2px) scale(1.05);
+    z-index: 1;
+}
+
+.btn-enviar {
+    background-color: #C1A875 !important;
+}
+
+.bi-facebook,
+.bi-instagram,
+.bi-whatsapp {
+    color: #C1A875;
+}
+
+.social-icons li {
+    margin: 50px 0;
+}
+
+.social-icons i {
+    font-size: 3rem;
+    color: #C1A875;
+    transition: transform 0.2s ease-in-out, color 0.2s;
+}
+
+.social-icons i:hover {
+    transform: scale(1.2);
+    color: #fff;
+}
+
+.social-icons span {
+    margin-left: 10px;
+    font-size: 1.5rem;
+    color: #C1A875;
+    transition: transform 0.2s ease-in-out;
+}
+
+.social-icons span:hover {
+    transform: scale(1.2);
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+    .carousel-caption p {
+        font-size: 0.85rem;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-widht: 576) {
+    .social-icons i {
+        font-size: 2rem;
+    }
+
+    .social-icons span {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Books</title>
+    <link rel="icon" href="imagens/logo_vaficon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Federant&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
+        <div class="container-fluid container-navbar">
+            <h1 class="navbar-brand m-2 section-title fs-1">Classic Books</h1>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <nav class="collapse navbar-collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre-a-livraria" class="nav-link">
+                            <i class="bi bi-house-door me-1"></i>
+                            Sobre a livraria
+                        </a>
+                    </li>
+
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-event me-1"></i>
+                            Eventos
+                        </a>
+                    </li>
+
+                    <li class="nav-item fw-bold">
+                        <a href="#destaques" class="nav-link">
+                            <i class="bi bi-star me-1"></i>
+                            Destaques
+                        </a>
+                    </li>
+
+                    <li class="nav-item fw-bold">
+                        <a href="#contato" class="nav-link">
+                            <i class="bi bi-envelope me-1"></i>
+                            Contato
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <section id="all-carousel">
+        <div class="container container-carousel">
+            <ol id="carousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="imagens/carousel/bookstore.png" class="d-block w-100" alt="livraria">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Fachada da tradição</h5>
+                            <p>A entrada da Classic Books Bookstore é um convite à nostalgia e ao conhecimento. 
+                            Com sua fachada verde-escura, janelas amplas e sinalização clássica, ela transmite o charme das livrarias de antigamente — onde cada visita é uma jornada literária esperando para começar.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="imagens/carousel/inside_bookstore.png" class="d-block w-100" alt="interior_da_livraria">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Interior que inspira</h5>
+                            <p>Ao entrar, o visitante é envolvido por estantes de madeira repletas de obras-primas e uma iluminação suave que convida à leitura. 
+                            O ambiente é silencioso, acolhedor e cuidadosamente organizado para que cada livro encontre seu leitor ideal.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="imagens/carousel/books.png" class="d-block w-100" alt="estante_de_livros">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Estante de tesouros literários</h5>
+                            <p>Nossa estante é um convite à descoberta. 
+                            Reunindo obras-primas da literatura mundial, ela reflete o cuidado e a curadoria que fazem da Classic Books Bookstore um refúgio para leitores exigentes.
+                            Cada título é uma porta aberta para novas ideias e emoções.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="imagens/carousel/coffeeshop.png" class="d-block w-100" alt="coffeeshop">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Café com aroma de época</h5>
+                            <p>Dentro do coffeeshop, nossos baristas combinam técnica e simpatia para transformar cada xícara em uma experiência memorável. 
+                            Com um ambiente acolhedor e aromas envolventes, eles são o coração pulsante do nosso espaço — onde café e literatura se encontram.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="imagens/carousel/employees.png" class="d-block w-100" alt="funcionários">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Uma equipe clássicos profissionais</h5>
+                            <p>Nossa equipe está pronta para receber você com conhecimento, elegância e paixão pelos grandes clássicos. 
+                            Com trajes formais e sorrisos acolhedores, eles representam o compromisso com a excelência e o atendimento personalizado que fazem da nossa livraria um espaço único.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+
+            </ol>
+        </div>
+    </section>
+
+    <section class="pt-5 pb-5" id="sobre-a-livraria">
+        <div class="container container-sobre pt-4 pb-4 text-center">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-5 mb-4 mb-md-0 text-center">
+                    <img src="imagens/customer.png" class="img-fluid rounded" alt="cliente_lendo">
+                </div>
+
+                <div class="col-md-7 ps-md-5">
+                    <h3>Sobre a livraria</h3>
+                    <p>
+                        Fundada há mais de duas décadas, a Classic Books Bookstore nasceu do desejo de criar um espaço onde os grandes clássicos da literatura mundial fossem celebrados como verdadeiros tesouros. 
+                        Localizada em uma charmosa rua arborizada, sua fachada verde-escura e letreiro elegante já se tornaram um ponto de referência para amantes da leitura, artistas e intelectuais.
+                    </p>
+                    <P>
+                        Ao cruzar a porta, o visitante é recebido por estantes de madeira maciça, iluminação suave e o aroma reconfortante de papel antigo. 
+                        Cada canto da livraria foi pensado para proporcionar uma experiência sensorial — não apenas de compra, mas de contemplação. 
+                        É comum ver leitores mergulhados em obras de Tolstói, Austen ou Machado de Assis, sentados em poltronas confortáveis, como se o tempo tivesse desacelerado.
+                    </P>
+                    <p>
+                        Mas o que torna a Classic Books ainda mais especial são as histórias que ela coleciona fora das páginas. 
+                        Ao longo dos anos, diversos atores e atrizes renomados passaram por aqui — alguns em busca de inspiração, outros para lançamentos literários. 
+                        Entre os visitantes ilustres, destacam-se:
+                    </p>
+                    <p>
+                        Lázaro Ramos, que lançou seu livro Na Minha Pele em uma noite memorável, repleta de debates sobre identidade e literatura.
+                    </p>
+                    <p>
+                        Beth Goulart, que compartilhou reflexões profundas sobre arte e espiritualidade durante o lançamento de O que transforma a gente?
+                    </p>
+                    <p>
+                        Isabel Fillardis, que emocionou o público com relatos sobre empoderamento e maternidade em sua autobiografia.
+                    </p>
+                    <p>
+                        Além dos eventos com artistas, a livraria promove encontros literários, clubes de leitura, noites de poesia e sessões de autógrafos com autores nacionais e internacionais. 
+                        O coffeeshop anexo é um ponto de encontro para conversas inspiradoras, onde ideias fluem entre xícaras de espresso e páginas marcadas.
+                    </p>
+                    <p>
+                        A Classic Books Bookstore não é apenas um lugar para comprar livros — é um espaço de memória, troca e descoberta. 
+                        Um templo silencioso onde cada visitante é convidado a se reconectar com o poder das palavras.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="pt-5 pb-5" id="eventos">
+        <div class="container container-eventos pt-4 pb-4">
+            <h3 class="text-center pt-4">Eventos</h3>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4" id="bookList">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="imagens/events/event_1.png" class="card-img-top img-fluid" alt="evento_noite_dos_classicos">
+                        <div class="card-body">
+                            <h5 class="card-title">Noite Dos Clássicos</h5>
+                            <p class="card-text">Noite perfeita para reunir leitores apaixonados por Dostoiévski, Austen e outros gigantes da literatura.</p>
+                            <div class="d-grid gap-2">
+                                <a href="#contato" class="btn btn-vinho" type="button">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col col-card">
+                    <div class="card h-100">
+                        <img src="imagens/events/event_2.png" class="card-img-top" alt="evento_noite_com_vinicius">
+                        <div class="card-body">
+                            <h5 class="card-title">Noite Com Vinícius</h5>
+                            <p class="card-text">Uma noite dedicada à leitura expositiva das obras de um dos maiores escritores brasileiros.</p>
+                            <div class="d-grid gap-2">
+                                <a href="#contato" class="btn btn-vinho" type="button">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col col-card">
+                    <div class="card h-100">
+                        <img src="imagens/events/event_3.png" class="card-img-top" alt="evento_vozes_da_livraria">
+                        <div class="card-body">
+                            <h5 class="card-title">Vozes Da Livraria</h5>
+                            <p class="card-text">Um dia dedicado a todos os leitores para que compartilhem suas ideias acerca de suas obras favoritas.</p>
+                            <div class="d-grid gap-2">
+                                <a href="#contato" class="btn btn-vinho" type="button">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col col-card">
+                    <div class="card h-100">
+                        <img src="imagens/events/event_4.png" class="card-img-top" alt="evento_parede_de_poesias">
+                        <div class="card-body">
+                            <h5 class="card-title">Parede De Poesias</h5>
+                            <p class="card-text">Compartilhe seus poemas com dezenas de outros poetas, escritores e leitores.</p>
+                            <div class="d-grid gap-2">
+                                <a href="#contato" class="btn btn-vinho" type="button">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="pt-5 pb-5" id="destaques">
+        <div class="container container-eventos pt-4 pb-4">
+            <h3 class="text-center pt-4">Destaques</h3>
+
+            <nav class="navbar navbar-generos bg-body justify-content-center">
+
+                <div class="dropdown-center m-2">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Autores
+                    </button>
+                    <ul class="dropdown-menu" id="filterAuthor">
+                    <li><a class="dropdown-item" href="#" data-author="">Todos</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="machado de assis">Machado De Assis</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="victor hugo">Victor Hugo</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="dostoievski">Dostoievski</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="jane austen">Jane Austen</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="george orwell">George Orwell</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="f. scott fitzgerald">F. Scott Fitzgerald</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="gabriel garcia marquez">Gabriel García Márquez</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="emily brontë">Emily Brontë</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="homero">Homero</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="leon tolstoi">Leon Tolstói</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="shakespeare">William Shakespeare</a></li>
+                    <li><a class="dropdown-item" href="#" data-author="miguel de cervantes">Miguel de Cervantes</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown-center m-2">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Gêneros
+                    </button>
+                    <ul class="dropdown-menu" id="filterGenre">
+                    <li><a class="dropdown-item" href="#" data-genre="">Todos</a></li>
+                    <li><a class="dropdown-item" href="#" data-genre="romance">Romance</a></li>
+                    <li><a class="dropdown-item" href="#" data-genre="drama">Drama</a></li>
+                    <li><a class="dropdown-item" href="#" data-genre="filosofia">Filosofia</a></li>
+                    <li><a class="dropdown-item" href="#" data-genre="épico">Épico</a></li>
+                    </ul>
+                </div>
+
+                <form class="d-flex m-2 form-genero" role="search" onsubmit="return false;">
+                    <input class="form-control me-2" type="search" id="searchTitle" placeholder="Pesquisar título..." aria-label="Search"/>
+                </form>
+            </nav>
+            
+            <div class="row row-cols-4 g-4" id="bookList">
+            
+                <li class="col book" data-author="jane austen" data-genre="romance" data-title="orgulho e preconceito">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/orgulho_e_precconceito.png" class="card-img-top" alt="orgulho_e_precconceito">
+                    <div class="card-body"><p class="card-text">Orgulho e Preconceito - Jane Austen</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="dostoievski" data-genre="filosofia" data-title="crime e castigo">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/crime_e_castigo.png" class="card-img-top" alt="crime_e_castigo">
+                    <div class="card-body"><p class="card-text">Crime e Castigo - Dostoievski</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="george orwell" data-genre="drama" data-title="1984">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/1984.png" class="card-img-top" alt="1984">
+                    <div class="card-body"><p class="card-text">1984 - George Orwell</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="f. scott fitzgerald" data-genre="drama" data-title="o grande gatsby">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/o_grande_gatsby.png" class="card-img-top" alt="o_grande_gatsby">
+                    <div class="card-body"><p class="card-text">O Grande Gatsby - F. Scott Fitzgerald</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="gabriel garcia marquez" data-genre="romance" data-title="cem anos de solidão">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/cem_anos_de_solidao.png" class="card-img-top" alt="cem_anos_de_solidao">
+                    <div class="card-body"><p class="card-text">Cem Anos de Solidão - Gabriel García Márquez</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="emily brontë" data-genre="romance" data-title="o morro dos ventos uivantes">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/o_morro_dos_ventos_uivantes.png" class="card-img-top" alt="o_morro_dos_ventos_uivantes">
+                    <div class="card-body"><p class="card-text">O Morro dos Ventos Uivantes - Emily Brontë</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="homero" data-genre="épico" data-title="odisseia">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/odisseia.png" class="card-img-top" alt="odisseia">
+                    <div class="card-body"><p class="card-text">Odisseia - Homero</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="leon tolstoi" data-genre="drama" data-title="guerra e paz">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/guerra_e_paz.png" class="card-img-top" alt="guerra_e_paz">
+                    <div class="card-body"><p class="card-text">Guerra e Paz - Leon Tolstói</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="shakespeare" data-genre="romance" data-title="romeu e julieta">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/romeu_e_julieta.png" class="card-img-top" alt="romeu_e_julieta">
+                    <div class="card-body"><p class="card-text">Romeu e Julieta - William Shakespeare</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="miguel de cervantes" data-genre="romance" data-title="don quixote">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/don_quixote.png" class="card-img-top" alt="don_quixote">
+                    <div class="card-body"><p class="card-text">Dom Quixote - Miguel de Cervantes</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="victor hugo" data-genre="drama" data-title="os miseráveis">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/os_miseraveis.png" class="card-img-top" alt="os_miseraveis">
+                    <div class="card-body"><p class="card-text">Os Miseráveis - Victor Hugo</p></div>
+                    </div>
+                </li>
+
+                <li class="col book" data-author="machado de assis" data-genre="romance" data-title="dom casmurro">
+                    <div class="card h-100">
+                    <img src="imagens/highlights/dom_casmurro.png" class="card-img-top" alt="dom_casmurro">
+                    <div class="card-body"><p class="card-text">Dom Casmurro - Machado de Assis</p></div>
+                    </div>
+                </li>
+            
+            </div>
+        </div>
+    </section>
+
+    <section class="pt-5 pb-5" id="contato">
+        <div class="container container-contato">
+            <h3 class="text-center pt-4">Contato</h3>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-5">
+
+                    <form class="form-contato m-5">
+                        <div class="m-2">
+                            <label for="name" class="form-label">Seu nome</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+
+                        <div class="m-2">
+                            <label for="email" class="form-label">Seu email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+
+                        <div class="m-2">
+                            <label for="telefone" class="form-label">Seu telefone</label>
+                            <input type="tel" class="form-control" id="telefone" required>
+                        </div>
+
+                        <div class="m-2">
+                            <label for="mensagem" class="form-label">Sua mensagem</label>
+                            <textarea class="form-control" id="mensagem"></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2 col-6 mx-auto">
+                            <button class="btn btn-enviar m-2" type="button">Enviar</button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+                <div class="col-12 col-md-6 offset-md-1 d-flex flex-column justify-content-center">
+                    <div class="list-unstyled social-icons">
+                        <ul>
+                            <li class="d-flex align-items-center mb-2">
+                                <a href="" class="d-flex align-items-center text-decoration-none">
+                                    <i class="bi bi-facebook"></i>
+                                    <span>Facebook</span>
+                                </a>
+                            </li>
+
+                            <li class="d-flex align-items-center mb-2">
+                                <a href="" class="d-flex align-items-center text-decoration-none">
+                                    <i class="bi bi-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                            </li>
+
+                            <li class="d-flex align-items-center mb-2">
+                                <a href="" class="d-flex align-items-center text-decoration-none">
+                                    <i class="bi bi-whatsapp"></i>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!--
+  
+  
+O Bootstrap oferece uma maneira muito prática de adicionar espaçamentos através das classes utilitárias de margem (`m-`) e padding (`p-`), que facilitam o ajuste de espaçamentos externos e internos, respectivamente. Para controlar o espaçamento nas direções específicas (lados, cima, baixo), você pode usar combinações dessas classes.
+## Classes de espaçamento no Bootstrap  
+  
+Bootstrap usa uma sintaxe padronizada para aplicar margens e paddings:
+- `m` para **margin** (margem externa)  
+- `p` para **padding** (espacamento interno)  
+- Depois você especifica a direção:  
+  - `t` = top (cima)  
+  - `b` = bottom (baixo)  
+  - `l` = left (esquerda)  
+  - `r` = right (direita)  
+  - `x` = esquerda e direita (horizontal)  
+  - `y` = cima e baixo (vertical)  
+  - sem direção especificada, aplica para todos os lados  
+  
+Exemplo: `mt-3` significa margin-top com espaçamento "3".
+## Valores do espaçamento  
+  
+O Bootstrap oferece valores numéricos de `0` a `5` para indicar o tamanho do espaçamento, sendo:
+- `0` = 0 (sem espaçamento)  
+- `1` = 0.25 rem (4px)  
+- `2` = 0.5 rem (8px)  
+- `3` = 1 rem (16px)  
+- `4` = 1.5 rem (24px)  
+- `5` = 3 rem (48px)  
+  
+## Exemplos práticos  
+  
+### Espaçamentos laterais (esquerda e direita)  
+  
+```html
+<div class="mx-4">
+ Aqui o elemento terá margin-left e margin-right com valor 4
+</div>
+```
+### Espaçamento superior e inferior (cima e baixo)  
+  
+```html
+<div class="my-2">
+ Aqui o elemento terá margin-top e margin-bottom com valor 2
+</div>
+```
+### Espaçamento individual em cima, baixo, esquerda, ou direita  
+  
+```html
+<div class="mt-3 mb-3 ml-2 mr-2">
+ margin-top 3, margin-bottom 3, margin-left 2, margin-right 2
+</div>
+```
+### Espaçamento uniformemente em todos os lados  
+  
+```html
+<div class="m-3 p-2">
+ margin 3 em todos os lados e padding 2 em todos os lados
+</div>
+```
+## Aplicando espaçamentos internos (padding)  
+  
+Se deseja aplicar espaçamento dentro do elemento (entre o conteúdo e a borda), você deve usar o prefixo `p` em vez de `m`. A sintaxe é exatamente igual, por exemplo:
+```html
+<div class="px-3 pt-2 pb-2">
+ padding left e right 3, padding top e bottom 2
+</div>
+```
+## Resumo    
+  
+  
+| Classe   | Significado          | Aplica em       | Valor      |  
+| -------- | -------------------- | --------------- | ---------- |  
+| `m`      | margin (margem)      | todos os lados  | 0 a 5      |  
+| `mt`     | margin-top           | cima            | 0 a 5      |  
+| `mb`     | margin-bottom        | baixo           | 0 a 5      |  
+| `ml` / `ms`* | margin-left (em RTL, `ms` para start) | esquerda | 0 a 5    |  
+| `mr` / `me`* | margin-right (em RTL, `me` para end) | direita | 0 a 5    |  
+| `mx`     | margin-left e margin-right | esquerda e direita | 0 a 5  |  
+| `my`     | margin-top e margin-bottom | cima e baixo | 0 a 5     |  
+  
+  
+(*) Com Bootstrap 5 foram introduzidas as classes para suporte RTL (`ms` e `me`).
+---
+Para mais detalhes, consulte a documentação oficial:  
+[Bootstrap espaçamento](https://getbootstrap.com/docs/5.0/utilities/spacing/)
+Com essa abordagem você consegue controlar facilmente o espaçamento dos elementos de forma rápida e responsiva utilizando apenas classes CSS prontas do Bootstrap, sem a necessidade de adicionar CSS customizado.
+
+
+Source(s):  
+[^0^]: https://getbootstrap.com.br/docs/4.1/utilities/spacing/
+-->
